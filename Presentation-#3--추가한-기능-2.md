@@ -1,7 +1,33 @@
-네트워크 기능
+# 네트워크 기능 구현
+원본 프로그램의 문제점
+
+      직접 컴퓨터에 접근하여 /dev/klg 파일을 가져오지 않으면 눌려진 키를 확인 할 수 없다!
+      -> 네트워크 포트를 열어서 데이터를 가져오자!
+
+## 수행 단계
+1. /dev/klg 파일 읽는 방법 모색 후 구현
+2. 네트워킹 기능 구현
+3. 모듈 실행 시 프로그램이 같이 실행되게 설계
+
+## 1. /dev/klg 파일 읽어오기
+1. 장치 열기 [open()](http://forum.falinux.com/zbxe/index.php?document_srl=408448&mid=C_LIB)
+2. 장치 읽기 [read()](http://forum.falinux.com/zbxe/index.php?document_srl=466628&mid=C_LIB)
+⋅⋅1. 읽은 데이터 중 업데이트 된 부분만 추출 [diff()](https://github.com/Holmes1st/OSS_Project/blob/master/key-logger/test/var.c#L5)
+3. 장치 닫기 [close()](http://forum.falinux.com/zbxe/index.php?document_srl=408451&mid=C_LIB)
 
 
+## 2. 네트워킹 기능 구현
+1. 포트 열기 [socket()](http://forum.falinux.com/zbxe/index.php?document_srl=429387&mid=C_LIB) [bind()](http://forum.falinux.com/zbxe/index.php?document_srl=430926&mid=C_LIB)
+2. 접속 대기 및 수락 [listen()](http://forum.falinux.com/zbxe/index.php?document_srl=438082&mid=C_LIB) [accept()](http://forum.falinux.com/zbxe/index.php?document_srl=438304&mid=C_LIB)
+   1. 보안적인 측면에서 특정한 사용자만 접속 할 수 있도록 설정 inet_ntoa(client_addr.sin_addr)
+3. 연결된 피어에게 데이터 전송 [write()](http://forum.falinux.com/zbxe/index.php?_filter=search&mid=C_LIB&search_target=title&search_keyword=write&document_srl=408456)
 
+## 3. 모듈에 프로그램 탑재
+```call_usermodehelper()``` 를 이용하여 커널에서 유저 어플리케이션 실행 가능
+
+=> init 의 리턴값으로 call_sermodehelper() 호출
+
+================
 
 ###발표자를 위한 코드 설명(나중에 삭제해야함)
 
