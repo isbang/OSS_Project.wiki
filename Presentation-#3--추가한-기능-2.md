@@ -30,7 +30,7 @@
 call_usermodehelper() // 이 함수를 이용하여 커널에서 유저 어플리케이션 실행 가능
 ```
 
-=> init 의 리턴값으로 call_sermodehelper() 호출
+=> klogger.c 에 있는 init 함수 리턴값으로 call_sermodehelper() 호출
 
 ================
 
