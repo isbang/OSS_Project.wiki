@@ -12,7 +12,7 @@
 ## 1. /dev/klg 파일 읽어오기
 1. 장치 열기 [open()](http://forum.falinux.com/zbxe/index.php?document_srl=408448&mid=C_LIB)
 2. 장치 읽기 [read()](http://forum.falinux.com/zbxe/index.php?document_srl=466628&mid=C_LIB)
-⋅⋅1. 읽은 데이터 중 업데이트 된 부분만 추출 [diff()](https://github.com/Holmes1st/OSS_Project/blob/master/key-logger/test/var.c#L5)
+   1. 읽은 데이터 중 업데이트 된 부분만 추출 [diff()](https://github.com/Holmes1st/OSS_Project/blob/master/key-logger/test/var.c#L5)
 3. 장치 닫기 [close()](http://forum.falinux.com/zbxe/index.php?document_srl=408451&mid=C_LIB)
 
 
