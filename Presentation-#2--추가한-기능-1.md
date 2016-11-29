@@ -26,12 +26,12 @@
 ###쉬프트 기능 구현후의 사진
 ![쉬프트 기능 구현 후](https://github.com/awrsole/Github_Practice1/blob/master/%ED%9B%84.png)
          
-###2. 백스페이스에 대한 처리
+##2. 백스페이스에 대한 처리
 <img src ="https://github.com/awrsole/Github_Practice1/blob/master/backspace.png? raw=true" width='1000'>
 
-###3. 탭에 대한 처리
+##3. 탭에 대한 처리
 <img src ="https://github.com/awrsole/Github_Practice1/blob/master/tab.png? raw=true" width='1000'>
-###4. 캡스락에 대한 처리
+##4. 캡스락에 대한 처리
 ![캡스락 처리](https://github.com/awrsole/Github_Practice1/blob/master/capslock.png)
 caps lock 이란 문구가 뜨게 처리함
 
