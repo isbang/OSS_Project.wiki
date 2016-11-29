@@ -16,3 +16,5 @@
 
 > [<img src="https://avatars0.githubusercontent.com/u/22047213?v=3&s=460" width="20"> 박준영 (노예)](https://github.com/awrsole) pjy9605@gmail.com
 
+<p align="right">
+[NEXT<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Next_Arrow.svg/2000px-Next_Arrow.svg.png" width="40" align=right>](https://github.com/Holmes1st/OSS_Project/wiki/Presentation-%231-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%ED%95%98%EA%B8%B0)
