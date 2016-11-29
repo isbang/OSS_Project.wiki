@@ -14,7 +14,6 @@
 
 ##1. 쉬프트 기능
 
-[쉬프트 기능 구현을 위한 branch](https://github.com/Holmes1st/OSS_Project/commits/shift)
 <img src ="https://github.com/awrsole/Github_Practice1/blob/master/1212.png? raw=true" width='1000'>
 ###쉬프트 기능 구현 단계
 
