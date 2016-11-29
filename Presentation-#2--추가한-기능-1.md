@@ -12,10 +12,9 @@
 <img src ="https://github.com/awrsole/Github_Practice1/blob/master/1212.png? raw=true" width='1000'>
 
          
-                쉬프트 기능 구현 전과 후
 
 
-         1-2. caps lock 기능
+1-2. caps lock 기능
 
 2. 네트워크 기능
    
