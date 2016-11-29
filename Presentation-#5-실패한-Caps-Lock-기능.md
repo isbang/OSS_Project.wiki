@@ -1,11 +1,11 @@
-첫번째 시도. ioctl
+## 첫번째 시도. ioctl
 
 
 ![](https://github.com/Holmes1st/OSS_Project/blob/master/images/4.PNG)
 
 
 
-두번째 시도.param->ledstate
+##두번째 시도.param->ledstate
 
 
 
@@ -16,7 +16,7 @@
 ![](https://github.com/Holmes1st/OSS_Project/blob/master/images/KakaoTalk_20161129_184259764.png)
 
 
-세번째 시도.getledstate
+##세번째 시도.getledstate
 
 ![](https://github.com/Holmes1st/OSS_Project/blob/master/images/5.PNG)
 
