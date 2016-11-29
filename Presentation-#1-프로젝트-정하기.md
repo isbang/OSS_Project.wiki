@@ -15,7 +15,9 @@
 
 **2. 너무 복잡하지 않은 구현원리**
 
+## 선택한 코드
 
+![코드](https://github.com/Holmes1st/OSS_Project/blob/master/images/code.PNG)
 
 ## 리눅스 커널
 
