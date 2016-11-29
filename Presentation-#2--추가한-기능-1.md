@@ -35,4 +35,4 @@ caps lock 이란 문구가 뜨게 처리함
 
 
 <p align="right">
-[NEXT<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Next_Arrow.svg/2000px-Next_Arrow.svg.png" width="40" align=right>](https://github.com/Holmes1st/OSS_Project/wiki/Presentation-%234-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
+[NEXT<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Next_Arrow.svg/2000px-Next_Arrow.svg.png" width="40" align=right>](https://github.com/Holmes1st/OSS_Project/wiki/Presentation-%233--%EC%B6%94%EA%B0%80%ED%95%9C-%EA%B8%B0%EB%8A%A5-2)
