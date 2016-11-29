@@ -28,3 +28,6 @@
 # **리눅스 커널**
 
 ![리눅스 커널](https://github.com/Holmes1st/OSS_Project/blob/master/images/system-architecture_bird1909.jpg)
+
+<p align="right">
+[NEXT<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Next_Arrow.svg/2000px-Next_Arrow.svg.png" width="40" align=right>](https://github.com/Holmes1st/OSS_Project/wiki/Presentation-%232--%EC%B6%94%EA%B0%80%ED%95%9C-%EA%B8%B0%EB%8A%A5-1)
