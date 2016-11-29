@@ -1,4 +1,4 @@
-# 주제 정하기 To determine subject
+# 주제 정하기
 
 ### 주제 선정 방식
 
