@@ -19,7 +19,7 @@
 ## 2. 네트워킹 기능 구현
 1. 포트 열기 [socket()](http://forum.falinux.com/zbxe/index.php?document_srl=429387&mid=C_LIB) [bind()](http://forum.falinux.com/zbxe/index.php?document_srl=430926&mid=C_LIB)
 2. 접속 대기 및 수락 [listen()](http://forum.falinux.com/zbxe/index.php?document_srl=438082&mid=C_LIB) [accept()](http://forum.falinux.com/zbxe/index.php?document_srl=438304&mid=C_LIB)
-   1. 보안적인 측면에서 특정한 사용자만 접속 할 수 있도록 설정 inet_ntoa(client_addr.sin_addr)
+   1. 보안적인 측면에서 특정한 사용자만 접속 할 수 있도록 설정 inet_ntoa(client_addr.sin_addr)을 이용하여 ip주소를 알아낼 수 있다.
 3. 연결된 피어에게 데이터 전송 [write()](http://forum.falinux.com/zbxe/index.php?_filter=search&mid=C_LIB&search_target=title&search_keyword=write&document_srl=408456)
 
 ## 3. 모듈에 프로그램 탑재
