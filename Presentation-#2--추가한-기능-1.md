@@ -31,7 +31,7 @@
 <img src ="https://github.com/awrsole/Github_Practice1/blob/master/tab.png? raw=true" width='1000'>
 ##4. 캡스락에 대한 처리
 ![캡스락 처리](https://github.com/awrsole/Github_Practice1/blob/master/capslock.png)
-<caps lock> 이란 문구가 뜨게 처리함
+caps lock 이란 문구가 뜨게 처리함
 
 
 
