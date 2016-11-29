@@ -26,3 +26,5 @@ $ cat /dev/klg
 ```sh
 $ sudo cat /proc/kmsg
 ```
+### 시연 영상
+<img src="https://github.com/Holmes1st/OSS_Project/blob/64a6f78d95126e5ea564395844fe77eab616825c/images/how_to_use.gif?raw=true" width='1000'>
