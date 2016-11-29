@@ -15,11 +15,11 @@
 
 **2. 너무 복잡하지 않은 구현원리**
 
-## 선택한 코드
+# 선택한 코드
 
 ![코드](https://github.com/Holmes1st/OSS_Project/blob/master/images/code.PNG)
 
-## 리눅스 커널
+# 리눅스 커널
 
 ![리눅스 커널](https://github.com/Holmes1st/OSS_Project/blob/master/images/system-architecture_bird1909.jpg)
 
