@@ -32,6 +32,9 @@ call_usermodehelper() // 이 함수를 이용하여 커널에서 유저 어플�
 
 => klogger.c 에 있는 init 함수 리턴값으로 call_usermodehelper() 호출
 
+<p align="right">
+[NEXT<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Next_Arrow.svg/2000px-Next_Arrow.svg.png" width="40" align=right>](https://github.com/Holmes1st/OSS_Project/wiki/Presentation-%234-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
+
 ================
 
 ###발표자를 위한 코드 설명(나중에 삭제해야함)
