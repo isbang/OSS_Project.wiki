@@ -5,7 +5,11 @@
 1. 대문자에 대한 처리
 
          1-1. 쉬프트 기능
-              ![쉬프트 기능을 위한 커밋](https://github.com/awrsole/Github_Practice1/blob/master/1212.png)
+
+                쉬프트 기능 구현을 위한 commit
+
+<img src ="https://github.com/awrsole/Github_Practice1/blob/master/1212.png? raw=true" width='1000'>
+
 
          1-2. caps lock 기능
 
