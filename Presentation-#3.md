@@ -3,8 +3,11 @@
 # 추가한 기능
 
 1. 대문자에 대한 처리
-    1-1. 쉬프트 기능
-    1-2. caps lock 기능
+
+         1-1. 쉬프트 기능
+              ![쉬프트 기능을 위한 커밋](https://github.com/awrsole/Github_Practice1/blob/master/1212.png)
+
+         1-2. caps lock 기능
 
 2. 네트워크 기능
    
