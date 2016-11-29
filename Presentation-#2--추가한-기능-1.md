@@ -12,13 +12,12 @@
 ##1. 쉬프트 기능
 
 [쉬프트 기능 구현을 위한 branch](https://github.com/Holmes1st/OSS_Project/commits/shift)
-
+<img src ="https://github.com/awrsole/Github_Practice1/blob/master/1212.png? raw=true" width='1000'>
 ###쉬프트 기능 구현 단계
 
 1. caps lock이 켜져있는지 확인한다.
 2. caps lock이 켜져있고 쉬프트를 눌렀다면 `get_ascii()`함수를사용하여 받은 알파벳을 소문자 아스키코드로 변환시키고 저장
 3. caps lock이 켜져있지않고 쉬프트 키를 눌렀다면  `shifted_get_ascii()`함수를 사용하여 알파벳을 대문자 아스키로 변환하고 저장
-<img src ="https://github.com/awrsole/Github_Practice1/blob/master/1212.png? raw=true" width='1000'>
 
          
 ##2. 백스페이스에 대한 처리
