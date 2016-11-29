@@ -11,6 +11,8 @@
 3. 모듈 실행 시 프로그램이 같이 실행되게 설계
 
 ## 1. /dev/klg 파일 읽어오기
+키로거가 수집한 데이터는 /dev/klg 에 저장 되므로 /dev/klg를 읽으면 된다
+
 1. 장치 열기 [open()](http://forum.falinux.com/zbxe/index.php?document_srl=408448&mid=C_LIB)
 2. 장치 읽기 [read()](http://forum.falinux.com/zbxe/index.php?document_srl=466628&mid=C_LIB)
    1. 읽은 데이터 중 업데이트 된 부분만 추출 [diff()](https://github.com/Holmes1st/OSS_Project/blob/master/key-logger/test/var.c#L5)
