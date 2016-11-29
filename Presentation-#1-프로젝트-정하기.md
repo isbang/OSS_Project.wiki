@@ -15,6 +15,8 @@
 
 **2. 너무 복잡하지 않은 구현원리**
 
+## 리눅스 커널
+
 ![리눅스 커널](https://github.com/Holmes1st/OSS_Project/blob/master/images/system-architecture_bird1909.jpg)
 
 ##대충 이런느낌의 대본 나중에 빼기
