@@ -19,19 +19,19 @@
 2. 쉬프트 키를 눌렀다면  `shifted_get_ascii()`함수를 사용하여 알파벳을 대문자 아스키로 변환하고 저장한다
 
 
-#쉬프트 기능 구현전의 모습
+##쉬프트 기능 구현전의 모습
 ![쉬프트 기능 구현전](https://github.com/awrsole/Github_Practice1/blob/master/%EC%A0%84.png)
-#쉬프트 기능 구현후의 사진
+##쉬프트 기능 구현후의 사진
 ![쉬프트 기능 구현 후](https://github.com/awrsole/Github_Practice1/blob/master/%ED%9B%84.png)
          
 ##2. 백스페이스에 대한 처리
-<img src ="https://github.com/awrsole/Github_Practice1/blob/master/backspace.png? raw=true" width='400'>
+<img src ="https://github.com/awrsole/Github_Practice1/blob/master/backspace.png? raw=true" width='1000'>
 
 ##3. 탭에 대한 처리
-<img src ="https://github.com/awrsole/Github_Practice1/blob/master/tab.png? raw=true" width='400'>
+<img src ="https://github.com/awrsole/Github_Practice1/blob/master/tab1.png? raw=true" width='1000'>
 ##4. 캡스락에 대한 처리
-
-실패
+![캡스락 처리](https://github.com/awrsole/Github_Practice1/blob/master/capslock.png)
+<caps lock> 이란 문구가 뜨게 처리함
 
 
 
