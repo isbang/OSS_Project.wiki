@@ -1,7 +1,7 @@
 ## How to build
 ```bash
-$ git clone https://github.com/Holmes1st/OSS_Project.git YOUR_REPO
-$ cd YOUR_REPO
+$ git clone https://github.com/Holmes1st/OSS_Project.git
+$ cd OSS_Project/key-logger
 $ sudo make             # you need root permission
 ```
 
@@ -20,6 +20,8 @@ $ sudo ./klg_unload.sh  # you need root permission
 ### How to see Keyloger file
 ```sh
 $ cat /dev/klg
+      or
+$ ./test/example/client.py 127.0.0.1 31337
 ```
 
 ### How to see Kernel Log file
