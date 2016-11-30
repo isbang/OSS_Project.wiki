@@ -1,4 +1,3 @@
-### [Issues during cooperating](https://github.com/Holmes1st/OSS_Project/issues)
 
 #수정 전의 프로그램의 문제점
 ###1.대문자를 처리해 주지않음
