@@ -8,9 +8,6 @@
 
 # 추가한 기능
 
-##1. 쉬프트 기능
-
-<img src ="https://github.com/awrsole/Github_Practice1/blob/master/1212.png? raw=true" width='1000'>
 ###쉬프트 기능 구현 단계
 
 1. 쉬프트를 누르지않은 상태라면 `get_ascii()`함수를사용하여 받은 알파벳을 소문자 아스키코드로 변환시키고 저장
